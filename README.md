@@ -94,5 +94,5 @@
 
 <p>
   Copyright &copy; 2026 <b>F-Studio</b>. All Rights Reserved.<br />
-  See <a href="./LICENSE"><code>LICENSE</code></a> for full terms. Official source: <a href="https://f-studio.foo.ng">https://f-studio.foo.ng</a>
+  See <a href="./license"><code>license</code></a> for full terms. Official source: <a href="https://f-studio.foo.ng">https://f-studio.foo.ng</a>
 </p>
