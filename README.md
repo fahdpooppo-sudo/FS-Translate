@@ -13,7 +13,7 @@
   <a href="https://github.com/fahdpooppo-sudo/FS-Translate/releases/latest">
     <img src="https://img.shields.io/badge/ANDROID-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
   </a>
-  <a href="./LICENSE">
+  <a href="./license">
     <img src="https://img.shields.io/badge/LICENSE-PROPRIETARY-D4AF37?style=for-the-badge" alt="Proprietary License" />
   </a>
 </p>
